@@ -1,0 +1,39 @@
+WORKFLOW :-
+
+1] LOT OF TERMINOLOGY :-
+
+- Dependancy injection, IOC , Autowiring , AutoConfiguration , Starter project
+
+2] VARITY OF APPLICATION :-
+
+- Web Applocation , Rest API , microservices , Full stack Application
+
+3] LOT OF TOOLS /FRAMEWORK :-
+
+Maven , gradle , spring Data , JPA , Hibernate , Docker and cloud 
+
+
+BEGINNER----------1]LEARN SPRING AND SPRINGBOOT-----------2]LEARN TOOL AND FRAMEWORK----------3]BUILD AND DEPLY PROJECT----------------GOAL
+
+
+
+
+STEPS :-
+
+1] SPRING FRAMEWOK :- 1] Core Spring Concept
+                      2] Dependancy injection
+                      3] Inversion of control
+                      4] Application Context
+
+2] SPRINGBOOT :- 1] Spring application
+                 2] starter Project
+                 3] Embeded server 
+                 4] Auto configuration
+
+3] TOOLS AND FRAMEWORK :- 1] Maven
+                          2] Gradle
+                          3] JPA
+                          4] Hibernate
+                          5] Docker 
+
+4]BUILD AND DEPLOY PROJECT
