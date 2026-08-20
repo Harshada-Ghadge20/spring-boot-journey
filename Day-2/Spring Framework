@@ -1,0 +1,59 @@
+SPRINGFRAMEWORK :-
+
+- We build varity of application using JAVA, SPRING and SPRINGBOOT 
+  1] WEB = website
+  2] REST API = Backend service send /recive 
+  3] FULL STACK = Frontend backend databse  
+  4] MICROSERVICES = Small service work together
+- Irrespactive of the application you are buillding
+
+Spring framework provide all the core features 
+  |
+Understanding spring all the core features spring boot easily
+  |
+Helps in debugging problems quickly
+
+
+WEB                              REST API                          MOICROSERVICES                          FULLSTACK
+APPLICATION
+
+
+                        SPRINGBOOT 
+                  SPRING FRAMEWORK = BASELINE 
+
+
+
+
+* TERMS :-
+
+1] TIGHT COUPLLING :-
+- One class depend on another class changing one class may force change in other class
+
+2] LOOSE COUPLLING :-
+- Classes are connected in a flexible way you can replace one game with another easily
+
+3] IOC CONTAINER :-
+- Spring container that create and manage object for us
+
+4] APPLICATION CONTEXT :-
+- The main spring container where spring store and manage object
+
+5] COMPONENT SCAN :-
+- Spring seraches your project and find classes it should manage 
+
+6] DEPENDANCY INJECTION :-
+- Spring give an object that dependancies it needs insted of the object creating them itself
+
+7] SPRING BEANS :-
+- Object managed by spring
+
+8] AUTO WIRING :-
+- Spring automatically connect required object together
+
+* TOOLS :-
+
+1] SPRING INITILIZER :-
+- Website to quickly create spring project
+
+2] MAVEN :-
+- As dependancy management tool
