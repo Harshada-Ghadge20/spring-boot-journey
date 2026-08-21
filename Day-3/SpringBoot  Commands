@@ -1,0 +1,15 @@
+IMPORTANAT COMMANDS  :-
+
+1] VERSION :- .mvnw.cmd-version
+2] DELETE OLD COMPILE FILE :- Remove-Recurse-force target-ErrorAction Silently continioue
+3] COMPILE PROJECT :- .\mvnw.cmd clean compile
+4] RUN :- .\mvnw.cmd Spring-boot:run
+
+
+* WHAT IS VAR :-
+
+- VAR :- Simplifies code 
+
+- NEW FEATURE IN JAVA 10 :- Introduction in java 10 
+
+- TYPE INFERANCE :- Allows the compiler to infer the type of the variable based on assigned 
