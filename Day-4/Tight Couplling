@@ -1,0 +1,35 @@
+TIGHT COUPLLING :-
+
+- It means one class is directly dependant on naother specific class
+- For Ex = Imagine a mobile charger that is 
+         = It works only with that phone 
+         = You can not use it with another phone 
+         = Use another phone you must replace or modify the carger
+         = One class is strongly connected to one particular class
+
+PROBLEM :-
+
+- Code difficult to change 
+- Code difficult to reuse 
+- Testing become difficult 
+- Adding new function require modify existing code 
+
+
+WHY COUPLLING IS IMPORTANT :-
+
+- COUPLLING = How much work is involved in change something
+
+1] Couplling is important everywhere 
+
+- A engine is tightly coupled to car
+- A wheel is loosely coupled to a car
+- You can take laptop everywhere 
+- A  Cpmuter on another hand is a little bit more difficult to move
+
+2] Couplling is even more important in buillding great software 
+
+- Only thing constant in technology is change 
+    = Buisness requirment change 
+    = Framework Change 
+    = Code change 
+- We want loose couplling as much as possible 
