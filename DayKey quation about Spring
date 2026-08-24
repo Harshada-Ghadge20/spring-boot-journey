@@ -1,0 +1,21 @@
+KEY QUATION ABOUT SPRING :-
+
+Q 1] Spring Container VS Spring Context VS Spring Application Context
+
+==> - Container create Java object , Store them together and manages their lifecycle manage java object
+
+* APPLICATION CONTEXT :-
+
+- It is the main interface used to represent the spring container 
+- Create and manage bean 
+
+IOC CONTAINER = Inversion of controlleer we create object ourselves new the programmer create and connect the object 
+
+EXAMPLE :- Think about restaurant
+1] Bean is a food
+2] Configuration class is the menu 
+3] Spring bcontainer is the kitchen 
+4] Dependancy injection is the chef putting all required ingidants together 
+5] Application context is the system through which you request food fromthe kitchen 
+
+- Similarly you do not crate object using new you request object from spring
